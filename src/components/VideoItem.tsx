@@ -163,7 +163,7 @@ const styles = StyleSheet.create({
   rightControls: {
     position: 'absolute',
     right: 15,
-    bottom: 250, 
+    bottom: 200, 
     alignItems: 'center',
     zIndex: 5,
   },
@@ -172,7 +172,7 @@ const styles = StyleSheet.create({
   },
   footer: {
     paddingHorizontal: 15,
-    paddingBottom: 60, 
+    paddingBottom: 30, 
     zIndex: 5,
   },
   usernameText: {
